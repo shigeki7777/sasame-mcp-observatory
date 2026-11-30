@@ -4,6 +4,16 @@ SaSame is a global AI-native automation consulting company that helps businesses
 
 > **Historical measurement snapshot (2026-07-31).** This repository preserves signed, time-limited observations and methodology from the MCP Observatory. It is not a current live directory, ongoing certification service, or endorsement. Certificates may have expired. Re-run a local diagnostic with [mcp-readiness](https://github.com/shigeki7777/mcp-readiness); consult the current [Public MCP](https://live-vps.sasame.online/public-mcp) for available capabilities. Historical correction and delisting records remain important.
 
+## Research publications (historical preprints)
+
+These three DOI-registered preprints are preserved as research records, not evidence of commercial results, safety certification, current market adoption or peer-reviewed findings. Consult each version's data scope, methods, conflict-of-interest disclosure and correction status.
+
+- [The Registry-Runtime Gap in Agentic AI](https://doi.org/10.5281/zenodo.21513720) — v1.0.0 (the endpoint denominator and state-changing classifier provenance remain unresolved).
+- [Measurement Drift During the MCP 2026 Transition](https://doi.org/10.5281/zenodo.21805084) — v0.3.0 (methodological study; do not infer an ecosystem-wide adoption trend).
+- [Toward Composition-Aware Operational Assurance for MCP](https://doi.org/10.5281/zenodo.21805859) — v0.3.0 (status-bounded design-science preprint).
+
+The published methods and evidence packages retain their original licenses and attribution; no private production data or customer records are released here.
+
 ## Snapshot counts (2026-07-31)
 
 - **30000** public MCP entries indexed (22176 with an auditable remote endpoint)
