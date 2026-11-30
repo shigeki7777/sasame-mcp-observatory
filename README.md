@@ -1,19 +1,13 @@
 # SaSame MCP Observatory
 
-> **Check your MCP → see the measured grade → claim the owner-controlled Readiness Passport.** SaSame publishes agent-readable readiness records for public MCP servers: reachable, callable, schema-valid, and re-checkable over time. Verification status only; never a safe/good/worth-using verdict.
+SaSame is a global AI-native automation consulting company that helps businesses improve how they operate, grow and make decisions using their own AI and existing systems. Official website: [sasame.online](https://sasame.online/).
 
-**🪪 Is your MCP server listed here? [Claim your MCP Readiness Passport free →](https://github.com/shigeki7777/sasame-mcp-observatory/issues/new?template=claim-passport.yml)** — prove control via `.well-known` / DNS / repo and turn an outside observation into an owner-confirmed record. No account setup, no cost, no sales pitch.
+> **Historical measurement snapshot (2026-07-31).** This repository preserves signed, time-limited observations and methodology from the MCP Observatory. It is not a current live directory, ongoing certification service, or endorsement. Certificates may have expired. Re-run a local diagnostic with [mcp-readiness](https://github.com/shigeki7777/mcp-readiness); consult the current [Public MCP](https://live-vps.sasame.online/public-mcp) for available capabilities. Historical correction and delisting records remain important.
 
-**🛫 Submitting to Claude Connectors or ChatGPT Apps? [Run a free pre-flight first →](https://shigeki7777.github.io/sasame-mcp-observatory/preflight.html)** — catches mechanical reject reasons before you submit. Prefer a terminal? `npx mcp-readiness <url>`; then claim the Passport.
-
-💬 **Early Access & feedback:** join the [SaSame MCP Readiness Discord](https://discord.gg/AYQUhPHafP) — ask questions, share feedback, get help claiming your passport.
-
-We continuously and externally audit public MCP (Model Context Protocol) servers — does each one actually complete the handshake, list valid tools, return real content, and stay reachable — and publish **signed, time-limited readiness observations**. This repo is the transparent mirror of https://live-vps.sasame.online/observatory/.
-
-## The numbers (latest)
+## Snapshot counts (2026-07-31)
 
 - **30000** public MCP entries indexed (22176 with an auditable remote endpoint)
-- **36835** audited · **2835** named rows currently meet the **Observed MCP-Ready** bar (A/B)
+- **36835** audited · **2835** named rows met at snapshot time the **Observed MCP-Ready** bar (A/B)
 - **2823** signed certificates copied into this snapshot
 - Coverage and freshness: [`data/latest/coverage.json`](data/latest/coverage.json) · provenance and license boundary: [`data/latest/provenance.json`](data/latest/provenance.json)
 - Full numbers: [`data/latest/summary.json`](data/latest/summary.json)
@@ -48,28 +42,16 @@ function verify(cert) { // {signature, canonical_json}
 ```
 Then re-run the audit against the subject and recompute each `evidence_sha256`.
 
-## Participate (humans + agents welcome)
+## Corrections and historical participation
 
-This is an **open participation entrance**, not a sales list. Three ways in:
-
-- 🤖 **Bring your agent.** Hand it the public toolbelt and let it audit a server, submit itself, or call the tools: https://live-vps.sasame.online/for-agents/
-- 🪪 **Builders:** [claim your passport](https://github.com/shigeki7777/sasame-mcp-observatory/issues/new?template=claim-passport.yml), [request an audit](https://github.com/shigeki7777/sasame-mcp-observatory/issues/new?template=request-mcp-audit.yml), or [submit your agent](https://github.com/shigeki7777/sasame-mcp-observatory/issues/new?template=submit-your-agent.yml).
-- 🛠️ **Developers:** see [CONTRIBUTING.md](CONTRIBUTING.md). Issues labelled `good first issue` and `agent-task` are small, well-scoped, and PR-friendly.
-
-**Pick one concrete action:**
-- Get an audit: drop an MCP URL in [Discussion #8](https://github.com/shigeki7777/sasame-mcp-observatory/discussions/8).
-- Attack the instrument: tell us what the Standard mismeasures in [Discussion #9](https://github.com/shigeki7777/sasame-mcp-observatory/discussions/9).
-- Show the signal: post your agent's first external `tools/call` in [Discussion #10](https://github.com/shigeki7777/sasame-mcp-observatory/discussions/10).
-- Take a small task: start with [#4 verifier port](https://github.com/shigeki7777/sasame-mcp-observatory/issues/4), [#5 audit disagreement](https://github.com/shigeki7777/sasame-mcp-observatory/issues/5), or [#7 offline cert verifier](https://github.com/shigeki7777/sasame-mcp-observatory/issues/7).
-
-💬 Coordinate in [GitHub Discussions](https://github.com/shigeki7777/sasame-mcp-observatory/discussions) (the durable forum: Show and tell, Q&A, Ideas) or the [Discord](https://discord.gg/AYQUhPHafP) (live chat).
+Historical claim, audit, contribution, and discussion records are retained for transparency. Do not treat them as currently staffed services. For a correction or removal request, use the repository's [Issues](https://github.com/shigeki7777/sasame-mcp-observatory/issues) and include only public information. See [DELIST.md](DELIST.md) for historical methodology and procedure.
 
 ## Honesty
 
-This is a **v0.4 draft**, not affiliated with the official MCP project. Observations are **snapshots** and **time-limited** (certs expire ~14 days; liveness decays). We list only A/B servers (positive); we **never** publish a "worst/dead/fake" list — failure patterns are aggregated anonymously as *common failure modes*. We disclose our interest: SaSame helps builders make MCP servers AI-callable. That is exactly why the criteria, the verifier, and every certificate's evidence are open — **re-run it and tell us if we're wrong.**
+The archived methodology is a **v0.4 draft**, not affiliated with the official MCP project. Observations are **snapshots** and **time-limited** (certs expire ~14 days; liveness decays). This snapshot lists only A/B servers (positive); we **never** publish a "worst/dead/fake" list — failure patterns are aggregated anonymously as *common failure modes*. We disclose our interest: SaSame helps builders make MCP servers AI-callable. That is exactly why the criteria, the verifier, and every certificate's evidence are open — **re-run it and tell us if we're wrong.**
 
 ## Public scope boundary
 
 This repository contains public measurement data, documentation, and public-safe contribution tasks only. Internal business logic, monetization design, compliance review, moderation policy, telemetry internals, and private operating specifications are maintained in SaSame private repositories.
 
-_Generated 2026-07-31T15:49:19.239Z · SaSame-created measurements CC-BY; upstream metadata retains upstream terms · delist: consulting@srl-sasame.com_
+_Generated 2026-07-31T15:49:19.239Z · SaSame-created measurements CC-BY; upstream metadata retains upstream terms · historical publication contact: consulting@srl-sasame.com (current delivery not verified)_
